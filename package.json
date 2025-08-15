@@ -19,6 +19,7 @@
     "@tabler/icons-react": "^3.34.1",
     "@telegram-apps/sdk-react": "^3.3.6",
     "axios": "^1.11.0",
+    "clsx": "^2.1.1",
     "dayjs": "^1.11.13",
     "dotenv": "^17.2.1",
     "eruda": "^3.4.3",
